@@ -1,0 +1,53 @@
+# Specific excludes requested by user
+/#1 project/
+/#1视频配音/
+/bgms/
+*.srt
+*.txt
+*.docx
+*.pdf
+*.ai
+*.mp4
+*.m4a
+*.mp3
+*.wav
+*.mov
+*.webm
+*.apng
+*.webp
+*.log
+
+# Design & covers
+video_cover.*
+标题_画板*.png
+414E0138576B1E80D74F19BE10E3C243.gif
+remotion-video/public/Thumbs up.*
+remotion-video/public/bikkuri_me_tobideru_woman.png
+
+
+
+# Skills and agents
+.agents/
+video-motion-design/
+
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Local agents and config
+/media/
+/PixPin_*.png
+/map projections.png
+
+# Remotion project build and dependencies
+/remotion-video/node_modules/
+/remotion-video/out/
+/remotion-video/build/
+/remotion-video/.env
+/remotion-video/tmp-*.png
+
+# OS junk
+.DS_Store
+Thumbs.db
+
